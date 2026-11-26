@@ -194,6 +194,14 @@ Run `brew install --cask cavoco/tap/preview3mf` or [download manually](https://g
 
 [![](screenshots/Preview3MF.png)](https://github.com/cavoco/Preview3MF)
 
+### [Floppeek](https://github.com/gfazioli/floppeek)
+
+> Preview Amiga disk images (.adf) — every drawer listed in a Workbench window, plus floppy Finder thumbnails with the volume name
+
+Run `brew install --cask gfazioli/tap/floppeek` or [download manually](https://github.com/gfazioli/floppeek/releases/latest)
+
+[![](screenshots/Floppeek.png)](https://github.com/gfazioli/floppeek)
+
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
